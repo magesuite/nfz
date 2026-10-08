@@ -6,13 +6,12 @@ namespace MageSuite\Nfz\Test\Integration\Controller\Healthcheck;
 
 class ElasticsearchTest extends \Magento\TestFramework\TestCase\AbstractController
 {
-    protected ?\Magento\Framework\HTTP\Client\Curl $curlClient = null;
-
     /**
      * @magentoAppArea frontend
      * @magentoDbIsolation disabled
      * @magentoAppIsolation enabled
      * @magentoDataFixture Magento/Catalog/_files/products.php
+     * @magentoDataFixture Magento/CatalogSearch/_files/full_reindex.php
      * @magentoConfigFixture default/nfz/elasticsearch/limit 10
      */
     public function testElasticsearchHealthcheckOk(): void
